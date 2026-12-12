@@ -19,7 +19,6 @@ void Lighting::turnOn() {
     glEnable(GL_LIGHT0);
     glEnable(GL_LIGHT1);
     glEnable(GL_COLOR_MATERIAL);
-    glColorMaterial(GL_FRONT_AND_BACK, GL_AMBIENT_AND_DIFFUSE);
     float a = 0.4f;
     float d = 0.6f;
     float s = 0.0f;
