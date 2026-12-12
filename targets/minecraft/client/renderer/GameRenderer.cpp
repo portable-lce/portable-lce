@@ -1641,7 +1641,6 @@ void GameRenderer::renderSnowAndRain(float a) {
 
     Tesselator* t = Tesselator::getInstance();
     glDisable(GL_CULL_FACE);
-    glNormal3f(0, 1, 0);
     glEnable(GL_BLEND);
     PlatformRenderer.StateSetBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA);
     glAlphaFunc(GL_GREATER, 0.01f);
@@ -2045,7 +2044,6 @@ void GameRenderer::setupFog(int i, float alpha) {
     }
 
     glFog(GL_FOG_COLOR, getBuffer(fr, fg, fb, 1));
-    glNormal3f(0, -1, 0);
     glColor4f(1, 1, 1, 1);
 
     int t = Camera::getBlockAt(mc->level, player, alpha);
@@ -2131,7 +2129,6 @@ void GameRenderer::setupFog(int i, float alpha) {
     }
 
     glEnable(GL_COLOR_MATERIAL);
-    glColorMaterial(GL_FRONT, GL_AMBIENT);
 }
 
 FloatBuffer* GameRenderer::getBuffer(float a, float b, float c, float d) {

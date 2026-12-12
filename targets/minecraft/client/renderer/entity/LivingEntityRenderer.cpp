@@ -404,7 +404,6 @@ void LivingEntityRenderer::renderName(std::shared_ptr<LivingEntity> mob,
                     glPushMatrix();
                     glTranslatef((float)x + 0, (float)y + mob->bbHeight + 0.5f,
                                  (float)z);
-                    glNormal3f(0, 1, 0);
 
                     glRotatef(-entityRenderDispatcher->playerRotY, 0, 1, 0);
                     glRotatef(entityRenderDispatcher->playerRotX, 1, 0, 0);
@@ -488,7 +487,6 @@ void LivingEntityRenderer::renderNameTag(std::shared_ptr<LivingEntity> mob,
 
     glPushMatrix();
     glTranslatef((float)x + 0, (float)y + 2.3f, (float)z);
-    glNormal3f(0, 1, 0);
 
     glRotatef(-this->entityRenderDispatcher->playerRotY, 0, 1, 0);
     glRotatef(this->entityRenderDispatcher->playerRotX, 1, 0, 0);

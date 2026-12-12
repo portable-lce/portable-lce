@@ -68,7 +68,6 @@ void SignRenderer::render(std::shared_ptr<TileEntity> _sign, double x, double y,
     float s = 1 / 60.0f * size;
     glTranslatef(0, 0.5f * size, 0.07f * size);
     glScalef(s, -s, s);
-    glNormal3f(0, 0, -1 * s);
     glDepthMask(false);
 
     int col = Minecraft::GetInstance()->getColourTable()->getColor(

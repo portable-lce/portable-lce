@@ -166,7 +166,6 @@ void ItemFrameRenderer::drawItem(std::shared_ptr<ItemFrame> entity) {
         glRotatef(180, 0, 0, 1);
         glScalef(1.0f / 256.0f, 1.0f / 256.0f, 1.0f / 256.0f);
         glTranslatef(-65, -107, -3);
-        glNormal3f(0, 0, -1);
         t->begin();
         int vo = 7;
         t->vertexUV(0 - vo, 128 + vo, 0, 0, 1);
